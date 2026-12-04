@@ -1,15 +1,18 @@
 class Solution {
     public void reverseString(char[] s) {
-        reverseHelper(s, 0);
+         int left = 0;
+        int right = s.length - 1;
 
-    }
-    private void reverseHelper(char[] s, int i) {
-            if(i >= s.length/2) return;
+        while (left < right) {
 
-            char temp = s[i];
-            s[i] = s[s.length - 1 - i];
-            s[s.length - 1 - i] = temp;
+            char temp = s[left];
 
-            reverseHelper(s, i + 1);   
+            s[left] = s[right];
+
+            s[right] = temp;
+
+            left++;
+            right--;
+        }
     }
 }
