@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Shaurya761/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shaurya761/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Shaurya761/Leetcode/tree/master/0283-move-zeroes) |
+| [1089-duplicate-zeros](https://github.com/Shaurya761/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1470-shuffle-the-array](https://github.com/Shaurya761/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shaurya761/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/Shaurya761/Leetcode/tree/master/1929-concatenation-of-array) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shaurya761/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Shaurya761/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Shaurya761/Leetcode/tree/master/0344-reverse-string) |
+| [1089-duplicate-zeros](https://github.com/Shaurya761/Leetcode/tree/master/1089-duplicate-zeros) |
 ## String
 |  |
 | ------- |
