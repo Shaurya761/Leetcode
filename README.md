@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Shaurya761/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Shaurya761/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0051-n-queens](https://github.com/Shaurya761/Leetcode/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/Shaurya761/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Shaurya761/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/Shaurya761/Leetcode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shaurya761/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Shaurya761/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Shaurya761/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Shaurya761/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Shaurya761/Leetcode/tree/master/0509-fibonacci-number) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shaurya761/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Shaurya761/Leetcode/tree/master/0055-jump-game) |
 ## Bit Manipulation
 |  |
 | ------- |
